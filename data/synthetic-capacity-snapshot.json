@@ -1,0 +1,69 @@
+{
+  "disclaimer": "Synthetic clean-room sample data only. No cloud credentials, customer data, proprietary assets, or real provider integrations are included.",
+  "generatedAt": "2026-06-08T09:00:00.000Z",
+  "clusters": [
+    {
+      "id": "aurora-north",
+      "name": "Aurora North Pool",
+      "provider": "Mock Nimbus",
+      "region": "us-west-2",
+      "gpuModel": "H100",
+      "totalGpus": 96,
+      "allocatedGpus": 66,
+      "reservedGpus": 8,
+      "pricePerGpuHour": 4.25
+    },
+    {
+      "id": "prairie-lab",
+      "name": "Prairie Lab Reserve",
+      "provider": "Mock Nimbus",
+      "region": "us-central-1",
+      "gpuModel": "H100",
+      "totalGpus": 64,
+      "allocatedGpus": 24,
+      "reservedGpus": 4,
+      "pricePerGpuHour": 3.55
+    },
+    {
+      "id": "mesa-east",
+      "name": "Mesa East Training Grid",
+      "provider": "Mock Helio",
+      "region": "us-east-1",
+      "gpuModel": "A100",
+      "totalGpus": 128,
+      "allocatedGpus": 104,
+      "reservedGpus": 10,
+      "pricePerGpuHour": 2.15
+    },
+    {
+      "id": "harbor-burst",
+      "name": "Harbor Burst Shelf",
+      "provider": "Mock Harbor",
+      "region": "us-east-1",
+      "gpuModel": "L40S",
+      "totalGpus": 80,
+      "allocatedGpus": 28,
+      "reservedGpus": 6,
+      "pricePerGpuHour": 1.05
+    },
+    {
+      "id": "metro-archive",
+      "name": "Metro Archive Queue",
+      "provider": "Mock Helio",
+      "region": "us-west-1",
+      "gpuModel": "A10",
+      "totalGpus": 72,
+      "allocatedGpus": 31,
+      "reservedGpus": 5,
+      "pricePerGpuHour": 0.58
+    }
+  ],
+  "workloads": [
+    { "id": "wl-inference-surge", "gpuModel": "H100", "gpuCount": 20, "durationHours": 5, "priority": "urgent" },
+    { "id": "wl-finetune", "gpuModel": "H100", "gpuCount": 16, "durationHours": 8, "priority": "standard" },
+    { "id": "wl-genomics-batch", "gpuModel": "A100", "gpuCount": 32, "durationHours": 12, "priority": "flex" },
+    { "id": "wl-render-backlog", "gpuModel": "L40S", "gpuCount": 40, "durationHours": 6, "priority": "standard" },
+    { "id": "wl-eval-nightly", "gpuModel": "A10", "gpuCount": 24, "durationHours": 4, "priority": "flex" }
+  ],
+  "mockIntegrations": ["Mock Nimbus", "Mock Helio", "Mock Harbor"]
+}

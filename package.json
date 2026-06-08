@@ -1,0 +1,16 @@
+{
+  "name": "expanse-public",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room GPU capacity optimization and marketplace demo with synthetic data.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node scripts/prepare-dist.mjs && tsc -p tsconfig.json && node scripts/copy-public.mjs",
+    "test": "npm run build && node --test tests/*.mjs",
+    "dev": "npm run build && node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
